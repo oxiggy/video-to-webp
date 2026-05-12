@@ -1,0 +1,6 @@
+node_modules/
+input/*
+!input/.gitkeep
+output/
+*.log
+.idea
